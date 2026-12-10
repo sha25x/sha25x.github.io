@@ -411,7 +411,6 @@
                 <li role="none"><a href="#experience" role="menuitem">experience</a></li>
                 <li role="none"><a href="#skills" role="menuitem">skills</a></li>
                 <li role="none"><a href="#projects" role="menuitem">research</a></li>
-                <li role="none"><a href="#tool-research" role="menuitem">tools_research</a></li>
                 <li role="none"><a href="#war-stories" role="menuitem">war_stories</a></li>
                 <li role="none"><a href="#certifications" role="menuitem">certs</a></li>
                 <li role="none"><a href="#contact" role="menuitem">contact</a></li>
@@ -425,7 +424,6 @@
             <a href="#experience">experience</a>
             <a href="#skills">skills</a>
             <a href="#projects">research</a>
-            <a href="#tool-research">tools_research</a>
             <a href="#war-stories">war_stories</a>
             <a href="#certifications">certs</a>
             <a href="#contact">contact</a>
@@ -846,30 +844,6 @@
                         <h3 class="p-title">Null Bhubaneswar & OWASP BBS</h3>
                         <p class="p-desc">Invited speaker at Null Bhubaneswar on "LLM Application Security" (2023) and presented on AI Security at OWASP Bhubaneswar. Active in security community.</p>
                         <a href="#" class="p-link">Learn More</a>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <!-- TOOLS & RESEARCH -->
-        <section id="tool-research" class="reveal" aria-labelledby="tool-research-title">
-            <div class="container">
-                <div class="sh">
-                    <div class="sh-label">tools &amp; research</div>
-                    <h2 class="sh-title" id="tool-research-title">Tool <span class="accent">&amp; Research</span></h2>
-                </div>
-                <div class="projects-grid">
-                    <article class="p-card">
-                        <span class="p-badge research">Open Source Tool</span>
-                        <h3 class="p-title">Vexor</h3>
-                        <p class="p-desc">Vexor is an open-source Model Context Protocol (MCP) server that gives an AI assistant access to structured web-application security-testing tools. It does not include or call its own language model: an MCP-compatible host supplies the reasoning, while Vexor provides security-specific tools and the testing workflow. The project is designed to organize an authorized assessment from discovery through verification and reporting. It maintains an engagement record of endpoints, inputs, technologies, observations, and test outcomes, then uses that context to highlight coverage gaps and suggest useful next steps. Specialist workflows cover issues such as access control, authentication, injection, server-side request forgery, and business logic. Browser tools support applications that rely on JavaScript or require an authenticated session. A verification component replays candidate behavior against a baseline and records whether it is confirmed, refuted, or inconclusive; reports can include request details to help reproduce verified findings. Vexor also emphasizes operational boundaries, including host allowlists, scope checks, configurable execution budgets, prompts before following newly discovered hosts, and secret redaction in saved records. Because it uses an existing MCP host, model choice and provider configuration remain with that host rather than Vexor. Its planner can dispatch specialist tasks in parallel and share engagement state between them; technology lookups can add public vulnerability context when software versions are identified. The README includes setup guidance for several MCP-compatible clients. It is currently an alpha project, so features and interfaces may change. It is intended for systems you own or are explicitly authorized to assess. Explore the source, setup instructions, and current status in the GitHub repository.</p>
-                        <a href="https://github.com/sha25x/vexor" target="_blank" rel="noopener noreferrer" class="p-link">View Vexor on GitHub</a>
-                    </article>
-                    <article class="p-card">
-                        <span class="p-badge research">Research Lab</span>
-                        <h3 class="p-title">SAIHNT Lab</h3>
-                        <p class="p-desc">SAIHNT Lab is the research site for Logos, a proposed cascaded neuro-symbolic architecture for finding vulnerabilities in software, including cyber-physical and embedded systems. The work addresses a familiar challenge in static analysis: fast pattern-based scanners can produce too many false positives, while deep formal analysis can be expensive, and relying on a large language model alone can be inconsistent and costly. Logos combines these approaches in stages. Deterministic patterns first filter code for candidate issues; syntax-aware slicing and call-graph context then help trace whether untrusted input can reach a security-sensitive operation. A bounded reasoning model evaluates the resulting evidence and whether the path appears reachable, while a deterministic calculation produces the CVSS 3.1 severity score. The research also treats embedded inputs as first-class security boundaries, including CAN and UART messages, BLE characteristics, hardware registers, and interrupt-driven code, rather than focusing only on conventional web or operating-system inputs. The whitepaper describes evaluations on historical cURL vulnerabilities and open-source embedded targets; its reported results and claims are detailed on the project site. The site explains how candidate filtering, local context retrieval, and bounded model review aim to reserve expensive inference for suspicious code instead of scanning every line with a model. It also walks through the architecture, its assumptions, and the kinds of software and hardware boundaries it is designed to analyze. Logos is presented as a research architecture and whitepaper, not as a packaged scanner download. The related Black Hat India presentation, “Killing the 91% Noise,” discusses a taint-aware RAG pipeline for cloud and embedded code. Visit the site for the technical whitepaper, architecture, and research details.</p>
-                        <a href="https://saihnt-lab.github.io/" target="_blank" rel="noopener noreferrer" class="p-link">Visit SAIHNT Lab</a>
                     </article>
                 </div>
             </div>
